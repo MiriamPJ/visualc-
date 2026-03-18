@@ -1,0 +1,17 @@
+C:\Users\miria\source\repos\GifAnimadoTren2\bin\Debug\net10.0-windows\GifAnimadoTren2.exe
+C:\Users\miria\source\repos\GifAnimadoTren2\bin\Debug\net10.0-windows\GifAnimadoTren2.deps.json
+C:\Users\miria\source\repos\GifAnimadoTren2\bin\Debug\net10.0-windows\GifAnimadoTren2.runtimeconfig.json
+C:\Users\miria\source\repos\GifAnimadoTren2\bin\Debug\net10.0-windows\GifAnimadoTren2.dll
+C:\Users\miria\source\repos\GifAnimadoTren2\bin\Debug\net10.0-windows\GifAnimadoTren2.pdb
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.Form1.resources
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.Properties.Resources.resources
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.csproj.GenerateResource.cache
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.AssemblyInfoInputs.cache
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.AssemblyInfo.cs
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.csproj.CoreCompileInputs.cache
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.dll
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\refint\GifAnimadoTren2.dll
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.pdb
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\GifAnimadoTren2.genruntimeconfig.cache
+C:\Users\miria\source\repos\GifAnimadoTren2\obj\Debug\net10.0-windows\ref\GifAnimadoTren2.dll
